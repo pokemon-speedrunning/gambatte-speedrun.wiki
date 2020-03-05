@@ -7,7 +7,7 @@
  
 ### Hard reset rework
 
-* Subframe hard resets now supported (Gen 2 save corruption routes, TCG card duplication should have parity with console)
+* Subframe hard resets now supported on GBP platform (Gen 2 save corruption routes, TCG card duplication should have parity with console)
 * Game audio now cuts immediately when the hard reset fade begins, to match GBP behavior
 * Rare quirky behavior (e.g. resets that take 1 or many frames too long, or Blue NSC crash where hard reset was never processed) should be mostly mitigated
  
