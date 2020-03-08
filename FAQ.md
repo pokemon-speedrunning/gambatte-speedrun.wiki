@@ -20,7 +20,7 @@ It's required to match both console "RNG" (random number generation) and timing.
 
 ## Why is there a fade/on-screen text after resetting?
 
-The Game Boy Player platform has a "fade" added on hard resets to roughly match console behavior and timing. This includes the (roughly) half-second after hard reset where inputs can still be registered (while the fade is taking place). In the non-PSR release, the Super Game Boy 2 platform also has a 2-second delay after hard reset to match the behavior of that console/platform.
+The Game Boy Player platform has a "fade" added on hard resets to roughly match console behavior and timing. This includes the [slightly more than] half-second window after hard reset where inputs can still be registered (while the fade is taking place). In the non-PSR release, the Super Game Boy 2 platform also has a 2-second delay after hard reset to match the behavior of that console/platform.
 
 The text after hard resets was added to easily identify the emulator and ROM, to help with verification of speedruns submitted to leaderboards.
 
