@@ -1,6 +1,6 @@
 ## What is Gambatte-Speedrun?
 
-Before 2017, BGB and Gambatte were the only allowed Game Boy [Color] emulators for speedruns in the Pokémon Speedruns (PSR) community, as they were the most accurate to console. As general purpose emulators, neither was perfect for the evolving needs of PSR. 
+Before 2017, BGB and Gambatte were the only allowed Game Boy [Color] emulators for speedruns in the Pokémon Speedruns (PSR) community, as they were the most accurate to console. As general purpose emulators, however, neither was perfect for the evolving needs of PSR. 
 
 With Gambatte being the best open-source option available, PSR developers created the Gambatte-Speedrun fork to address issues pertinent to PSR and speedrunning in general.
 
