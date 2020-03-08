@@ -30,7 +30,7 @@ The emulator has knowledge of the English-version ROMs approved for speedruns of
 
 ## Where are the menu options for cheats, turbo buttons, and other standard emulator settings?
 
-Most functionality that is typically banned in speedruns has either been disabled or removed in Gambatte-Speedrun, to prevent unwanted behavior from occurring during gameplay. Generally speaking, these "unwanted behaviors" are ones not possible to normally occur on console (e.g. specific input combinations, or bindings of inputs).
+Most functionality that is typically banned in speedruns has either been disabled or removed in Gambatte-Speedrun, to prevent unwanted behavior from occurring during gameplay. Generally speaking, these "unwanted behaviors" are ones not possible to normally occur on console (e.g. specific input combinations, certain bindings of inputs, etc.).
 
 ## I have a feature request, issue, and/or complaint; where should I report it?
 
