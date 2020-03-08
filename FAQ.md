@@ -1,6 +1,8 @@
-## What/Why is Gambatte-Speedrun?
+## What is Gambatte-Speedrun?
 
-Before 2017, BGB and Gambatte were the only allowed emulators for speedruns in the Pokémon Speedruns (PSR) community, as they were the most accurate to console. As general purpose emulators, neither was perfect for the evolving needs of PSR. With Gambatte being the best open source Game Boy [Color] emulator available, PSR developers created a fork to address issues pertinent to PSR and speedrunning in general.
+Before 2017, BGB and Gambatte were the only allowed Game Boy [Color] emulators for speedruns in the Pokémon Speedruns (PSR) community, as they were the most accurate to console. As general purpose emulators, neither was perfect for the evolving needs of PSR. 
+
+With Gambatte being the best open-source option available, PSR developers created the Gambatte-Speedrun fork to address issues pertinent to PSR and speedrunning in general.
 
 ## Where can I download the emulator?
 
@@ -12,21 +14,21 @@ Yes, a BIOS (or bootroom) file is required before playing. These files will typi
 
 ## Why is a BIOS required to play games?
 
-It's required to match both console RNG and timing.
+It's required to match both console "RNG" (random number generation) and timing.
 
-## Why is there a "fade"/on-screen text after resetting?
+## Why is there a fade/on-screen text after resetting?
 
-The Game Boy Player (both releases) and Super Game Boy 2 (non-PSR release only) platforms have fades added on hard resets to roughly match console behavior and timing for those particular platforms. Emulation of Game Boy Player includes the extra half second (roughly) after hard reset where inputs can still be registered (while the fade is happening).
+The Game Boy Player platform has a "fade" added on hard resets to roughly match console behavior and timing. This includes the (roughly) half-second after hard reset where inputs can still be registered (while the fade is taking place). In the non-PSR release, the Super Game Boy 2 platform also has a 2-second delay after hard reset to match the behavior of that console/platform.
 
 The text after hard resets was added to easily identify the emulator and ROM, to help with verification of speedruns submitted to leaderboards.
-    
+
 ## Is there a way I can make sure I have the right ROM before I do any attempts?
 
 The emulator has knowledge of the English-version ROMs approved for speedruns of Pokémon Red/Blue, Pokémon Yellow, Pokémon Gold/Silver, Pokémon Crystal, and Pokémon Trading Card Game. If your ROM matches one of these approved ROMs, "\<PSR\>" will be displayed in the title bar of the emulator window (directly after the file name of the ROM).
 
 ## Where are the menu options for cheats, turbo buttons, and other standard emulator settings?
 
-Any functionality that is typically banned in speedruns has either been disabled or removed in Gambatte-Speedrun, to prevent cheating. Other behavior (e.g. specific keybindings or input combinations) has also been addressed to prevent various other things that are not possible on console.
+Most functionality that is typically banned in speedruns has either been disabled or removed in Gambatte-Speedrun, to prevent unwanted behavior from occurring during gameplay. Generally speaking, these "unwanted behaviors" are ones not possible to normally occur on console (e.g. specific input combinations, or bindings of inputs).
 
 ## I have a feature request, issue, and/or complaint; where should I report it?
 
