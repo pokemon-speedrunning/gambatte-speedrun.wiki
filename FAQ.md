@@ -10,9 +10,9 @@ The most recent release of Gambatte-Speedrun can always be found at [this link](
 
 ## I loaded a game, but got a message about a BIOS. Do I need to do something else?
 
-Yes, a BIOS (or bootroom) file is required before playing. These files will typically have a `.bin` extension; once the file location is specified, you won't be asked again.
+Yes, a BIOS (or bootroom) file is required before playing. These files will typically have a `.bin` extension; once a bootrom's file location is specified, you won't be asked for it again.
 
-Gambatte-Speedrun does not distribute the bootroms, so they will need to be obtained from elsewhere.
+Gambatte-Speedrun does not distribute any of the Game Boy bootroms, so they will need to be obtained from elsewhere.
 
 ## Why is a BIOS required to play games?
 
