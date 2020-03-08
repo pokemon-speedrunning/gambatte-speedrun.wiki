@@ -34,4 +34,4 @@ Most functionality that is typically banned in speedruns has either been disable
 
 ## I have a feature request, issue, and/or complaint; where should I report it?
 
-The `#gambatte-speedrun` channel on [the PSR Discord server](https://discord.gg/0UUw8zDe2hWlwRsm) will be the best place most of the time. You may also want to file a github issue on the [Issues Page](https://github.com/pokemon-speedrunning/gambatte-speedrun/issues) so it can be more easily tracked.
+The `#gambatte-speedrun` channel on [the PSR Discord server](https://discord.gg/0UUw8zDe2hWlwRsm) will be the best place most of the time. You may also want to file a github issue ([link](https://github.com/pokemon-speedrunning/gambatte-speedrun/issues)) so that it can be more easily tracked.
